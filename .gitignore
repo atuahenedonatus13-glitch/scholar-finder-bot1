@@ -1,0 +1,6 @@
+users.db
+bot.log
+watchdog.sh
+watchdog.log
+__pycache__/
+*.pyc
